@@ -1,0 +1,4 @@
+interface:
+  display_name: "Upfluence YouTube KOL Discovery"
+  short_description: "Find and review YouTube KOLs through Upfluence"
+  default_prompt: "Use $upfluence-youtube-kol-discovery to build a reviewed YouTube creator shortlist for this campaign."
